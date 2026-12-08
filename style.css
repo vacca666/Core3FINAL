@@ -1,0 +1,145 @@
+
+:root {
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    --bg: #f4f1ea; --fg: #2b2b2b; --accent: #8a8a8a; --radius: 12px; --speed: 0.6s;
+      --size: 1rem;
+      --line-height: 1.5;
+  --spacing: 0em;
+  margin: 20px;
+    --font: system-ui, zalandoSans;
+
+
+    
+  }
+  html { height: 100%; }
+  body {
+
+    background: var(--bg); color: var(--fg);
+    transition: background var(--speed), color var(--speed);
+    display: flex; flex-direction: column; align-items: center;
+    padding: 24px 16px; box-sizing: border-box;
+      font-size: var(--size);
+        font-size: var(--size);
+  line-height: var(--line-height);
+  letter-spacing: var(--spacing);
+  margin: var(--margin); min-height: 100%; 
+        font-family: var(--font);
+
+
+
+
+  } 
+
+
+  main { width: 100%; max-width: 520px; }
+  h1 { font-size: 1.4rem; margin: 0 0 16px; }
+  button {
+    font: inherit; padding: 10px 14px; cursor: pointer;
+    border: 2px solid var(--accent); background: transparent; color: var(--fg);
+    border-radius: var(--radius); transition: all var(--speed);
+  }
+  button:hover { background: var(--accent); color: var(--bg); }
+
+  .row { display: flex; gap: 8px; margin-bottom: 16px; }
+  input[type=text] {
+    flex: 1; font: inherit; padding: 10px; border-radius: var(--radius);
+    border: 2px solid var(--accent); background: transparent; color: var(--fg);
+
+   
+  }
+  .card {
+    padding: 24px; border-radius: var(--radius); background: var(--accent);
+    color: var(--bg); transition: all var(--speed); text-align: center;
+  }
+
+.hidden { opacity: 0; visibility: hidden; }
+
+
+#extra { font-size: var(--size); }
+
+.blurb{
+    margin-left: 200px;
+    margin-right: 200px;
+    font-size: 24px;
+        font-size: 24px;
+    color: black;
+    font-family: 'Zalando Sans light';
+src: url(ZalandoSans-VariableFont_wdth,wght.ttf<ZalandoSans-Regular.ttf);
+}
+
+a{
+    font-size: 24px;
+    color: black;
+    font-family: 'Zalando Sans medium';
+src: url(ZalandoSans-VariableFont_wdth,wght.ttf<ZalandoSans-Regular.ttf);
+}
+
+a:hover{
+    color: blue;
+}
+
+img{
+    width: 40%;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+    margin-bottom: 2vh;
+    margin-top: 2vh;
+}
+
+.block{
+    width: 100%;
+    height: 20vh;
+}
+
+h1{
+    justify-content: left;
+    text-align: left;
+}
+
+.text{
+    margin-bottom: 60vh;
+}
+
+.space{
+    height: 60vh;
+}
+
+.extra, #extra { width: 100%; }
+
+.article {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;      /* needed for sticky to work */
+  max-width: 1200px;
+  margin: 0 auto 20vh;
+}
+
+.images {
+  position: sticky;
+  top: 20px;
+}
+
+.images img {
+  width: 100%;
+  margin: 0 0 2vh;
+}
+
+.caption{
+  font-size: calc(var(--size) * 0.7);
+  line-height: 1.3;
+  margin: 0 0 3vh;
+}
+
+
+
+
+
+@media (max-width: 700px) {
+  .article { grid-template-columns: 1fr; }
+  .images { position: static; }
+}
+
